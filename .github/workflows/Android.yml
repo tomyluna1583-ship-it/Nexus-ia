@@ -1,1 +1,9 @@
-
+NEXUS-AI
+ ├── .github
+ │    └── workflows
+ │         └── android.yml
+ ├── buildozer.spec
+ ├── main.py
+ ├── app_kivy.py
+ ├── core
+ └── tests
